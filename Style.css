@@ -1,0 +1,38 @@
+.surprise-container{
+    text-align:center;
+    margin-top:40px;
+}
+
+#surpriseBtn{
+    background:linear-gradient(45deg,#ff4b91,#ff85c2);
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:20px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#surpriseBtn:hover{
+    transform:scale(1.08);
+}
+
+.hidden-message{
+    margin-top:20px;
+    font-size:24px;
+    color:white;
+    display:none;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
